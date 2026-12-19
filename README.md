@@ -195,7 +195,7 @@ int main() {
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/blackrose-36/blackrose-36/output/pink-snake.svg" alt="snake eating my contributions"/>
+<img src="snake.yml"/>
 
 </div>
 
